@@ -402,3 +402,6 @@
 [submodule "fixmyscan.koplugin"]
 	path = fixmyscan.koplugin
 	url = https://github.com/fightme-cmd/fixmyscan.koplugin.git
+[submodule "droogtionary.koplugin"]
+	path = droogtionary.koplugin
+	url = https://github.com/kar1walsh/droogtionary.koplugin.git
